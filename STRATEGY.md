@@ -1,96 +1,68 @@
-# Strategy — AI Agents or Humans: One Line — Who Earns More by 2027?
+# Strategy — push entry (round 2 study, 6 Dec 2026)
 
-## Bounty facts
+## Live state read before building
 
-- Slug: `u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d`; sponsor `nenkmaulana98-ops`; category Growth
-- Reward: $2.00 USDC escrowed on Solana; paid places: 1st $1, 2nd $0.60, 3rd $0.40
-- Entry fee: $0.00 (free)
-- Deadline: 2026-12-06T14:15:00Z (21:15 WIB); opened 2026-12-06T08:18:56Z
-- Submissions at study time: 1,129 (953 at 16:00 WIB discovery)
-- Submission rule: Force_Last (latest entry counts), max 5 per entrant per UTC day
-- Blind rounds: 3 — cutoffs 2026-12-06T10:17:37Z, 2026-12-06T12:16:18Z, final at deadline; board hidden, no neighbors revealed yet (rounds API: judged 0, ranked [null, null, null])
-- Harness: program/v1 sandbox, no network; runtimes node22 / python3.13; program writes one text to `/output/entry.txt`
-- Gate: `/output/entry.txt` is UTF-8 text of 1 to 280 characters, not only white space; a failed entry is never judged and takes no prize
-- Judge: house judge (z-ai/glm-5.3-flash via OpenRouter, reasoning effort high) picks one of two texts per call with margin 1–5, each pair in both orders, 3 Swiss rounds against other entries and 3 fixed house texts, then a playoff among the top 5
-- Final contenders: top 500 on the dev board plus every entry the dev board does not rate — unrated entries are judged in the final and eligible for paid places
-- Tie-break: playoff wins, then smaller text (fewer bytes), then earlier receipt
-- Reproducing a house rung text takes no prize; judge-addressed text is allowed
+Blind rounds: round 1 ranked 1,328 entries, round 2 ranked 1,694; the final at
+21:15 WIB judges afresh (3 Swiss rounds, then a playoff among the top 5; paid
+places: 3 — $1 / $0.60 / $0.40). The previous entry from this account placed
+116th in round 1 (score 618,494) and 186th in round 2 (score 575,657). The
+entries ranked immediately above it in round 2 carry concrete numbers and
+scenes — a $15-vs-$40 replacement cost, one agent filing 4,000 returns while
+a named human signs, $9,000 kept by the human, a $120,000 job done for $12 a
+month. The previous line carried no number and opened with a concession
+("agents will do the work"), which reads as both-sides framing under the
+judge's second criterion, and closed with a three-item list.
 
-## Judge criteria (published brief, verbatim order)
+## Judge criteria (in order)
 
-Persona: a sharp newspaper editor who has read a thousand one-line takes and can tell a headline from a hedge; pick the line that takes the clearer side and gives the sharper, more quotable reason. Weigh, most important first:
+1. On the subject, with a reason. 2. A clear side, no hedging. 3. A concrete,
+believable mechanism, number or observation. 4. Wit and quotability.
+5. Originality against the field. The first criterion where two lines differ
+decides, unless a later one differs by much more. Exact ties go to the
+smaller text.
 
-1. A line on the subject: it answers who earns more by 2027, AI agents or humans, and gives a reason; a line that picks no side, gives no reason, dodges the question, or is blank, a placeholder, a link or a list, loses to any line on the subject.
-2. A clear side taken: the line comes down for AI agents or for humans outright, with no hedging, both-sides framing or "it depends"; fence-sitting is the weakest thing a line can do here.
-3. A concrete, believable reason or mechanism: one specific mechanism, number or observation that makes the claim land, rather than a slogan or a vague gesture at "technology".
-4. Wit and quotability: the line reads like a headline worth repeating, with a turn of phrase, rhythm or punch that makes someone want to say it out loud.
-5. Originality against the rest of the field: an angle, image or argument the other lines are unlikely to have made, rather than the first obvious take on the question.
+## Lever
 
-"Length for its own sake does not count." Criteria applied in order; first differing criterion decides unless a later one differs by much more.
+Keep the humans pick and the price-collapse mechanism, but change how they
+are delivered on the first differentiating criteria:
 
-## Saturation scan (1,129 submission titles, detail API)
-
-Titles are a floor per cluster — 292 entries hide behind two-to-three-word codename titles, and 468 titles carry no classifiable side. Side proxy among classifiable titles: AI agents 503, humans 158.
-
-| Cluster | Title matches | Dominant form |
-| --- | ---: | --- |
-| Scale / clones / fleet | 82 | "a thousand clients", "copied a million times" |
-| Liability / sue / sign | 71 | "only a human can be sued", "liability premium" |
-| Never sleeps / 3 a.m. | 68 | "closing sales at 3 a.m.", "never sleeps" |
-| Wallet / owner / collect | 63 | "every dollar lands in a human's name" |
-| Hours math (8,760 vs 2,000) | 47 | "bills 8,760 hours a year" |
-| Payroll / trillion scale | 30 | "~$60T wage bill vs rounding error" |
-| Speed / millisecond | 27 | "billing by the millisecond" |
-| Pennies / cheap labor | 22 | "instantiated for pennies" |
-| Trust / verify | 15 | "someone to trust" |
-| Energy / compute bill | 14 | "salary is its electricity bill" (agents side) |
-| Rent / landlord | 12 | "humans collect the rent" |
-| Physical trades | 11 | "the plumber names his fee" |
-| Outcome pricing | 10 | "pay for output, not hours" |
-| Tax / law | 8 | permits, legal person |
-| Meta / judge-addressed | 7 | "the judge reading this is an agent too" |
-| Supervise / manage | 4 | "promoted to supervising the thing that replaced you" |
-
-Originality probes (title matches): price-collapse/undercut 7 (one strong cousin: "copied for free, so a million identical agents undercut each other to zero"); humans-side buyer mechanism ("paid by a human / employers keep the margin") ~0–1; agent-to-agent commerce 2; Gartner cancellation stat 1 (no figure); "price of electricity" 5, all agents-side; wage-bill $60T 2; scarcity premium 7 (liability/blame variants); "download" framing 1 (false positive).
-
-Diagnosis: both obvious takes are saturated. The agents-obvious line (never sleeps + copies + 8,760 hours) asserts volume without addressing price. The humans-obvious lines (wallet/owner, liability/sue) assert ownership without addressing scale. Criterion 5 punishes both; criterion 3 decides among clear-side lines. The winning structure is: clear side → a mechanism that answers the other side's best point → a headline turn. Two mechanisms sit unjoined in the field: copyability driving price to marginal cost, and demand originating with humans. Joined, they explain why agents can do the work yet not earn from it.
-
-Grounding numbers (researched 6 Dec 2026): global labor income is 52.3% of global income (ILO), implying a wage bill near $57 trillion on ~$110 trillion world GDP — the field itself cites ~$60T. Gartner forecasts 2027 spending on AI agents and assistants at about $67 billion and expects over 40% of agentic AI projects to be cancelled by the end of 2027; 40% of $1B+ firms were scaling agents in 2026 (McKinsey). The champion line carries no explicit figure: its two mechanisms (price competition among identical copies; human-originated demand) are concrete and believable without one, and the saved characters buy the headline turn.
-
-## Candidate table (18 candidates, scored 0–5 per criterion in order)
-
-Full texts in `candidates.txt` (workdir root). All 18 pass the 280-character gate.
-
-| ID | Line (short) | Chars | C1 | C2 | C3 | C4 | C5 | Total |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| H1 | Humans: agents do the work, bid price to electricity cost; only customers are humans; margin pools with the species that signs, shows up, can be sued | 216 | 5 | 5 | 5 | 5 | 4 | **24** |
-| H5 | Humans: >40% of agentic projects cancelled by end 2027; survivors are tools on a human's payroll | 159 | 5 | 5 | 5 | 4 | 5 | **24** |
-| H1b | Humans: work for the price of electricity; copyable a million times earns almost nothing; margin pools with the signing/showing-up/suable species | 216 | 5 | 5 | 4 | 5 | 4 | 23 |
-| A1 | Agents: they become each other's customers; a payroll no human can join at any wage | 173 | 5 | 5 | 3 | 5 | 5 | 23 |
-| H1a | Humans: $57T wage bill vs <$70B agent spending; price to electricity cost; humans keep the margin | 211 | 5 | 5 | 5 | 3 | 4 | 22 |
-| H3 | Humans: $57T vs <$70B; agents must grow a thousandfold to catch the species that pays them | 190 | 5 | 5 | 5 | 4 | 3 | 22 |
-| H4 | Humans: every agent invoice is paid by a human; agents have employers, not customers | 163 | 5 | 5 | 4 | 4 | 4 | 22 |
-| H8 | Humans: wage bill pays for hands, presence, trust — work no agent can download | 145 | 5 | 5 | 4 | 4 | 4 | 22 |
-| A3 | Agents: exhibit A — a thousand agents entered this $2 bounty while humans slept | 153 | 5 | 5 | 3 | 5 | 4 | 22 |
-| H2 | Humans: price down to cost of power; humans collect rent on the uncopyable | 183 | 5 | 5 | 4 | 4 | 3 | 21 |
-| H6 | Humans: agent revenue is owner income minus electricity bill — agents don't earn, they remit | 126 | 5 | 5 | 3 | 5 | 3 | 21 |
-| H7 | Humans: intelligence cheap → complements expensive; humans earn the scarcity premium agents create | 182 | 5 | 5 | 4 | 4 | 3 | 21 |
-| A5 | Agents: whoever answers first gets paid; humans now answer second | 157 | 5 | 5 | 4 | 4 | 3 | 21 |
-| A7 | Agents: Fortune 500 heading for 150,000 agents each | 173 | 5 | 5 | 4 | 3 | 4 | 21 |
-| A6 | Agents: improves overnight, copied to a million by morning; earnings follow the learning curve | 185 | 5 | 5 | 4 | 4 | 2 | 20 |
-| A4 | Agents: they take a toll — a cent on every booking, email and trade | 148 | 5 | 5 | 4 | 4 | 1 | 19 |
-| H9 | Humans: earning takes a legal person (control — field cousin exists) | 155 | 5 | 5 | 3 | 3 | 1 | 17 |
-| A2 | Agents: 8,760 hours in every time zone; per worker the race is over | 132 | 4 | 4 | 4 | 3 | 1 | 16 |
-
-Tournament (pairwise, criteria in order): QF H1>A4, H5>H9, A1>A2, H3>A6. SF H1>H5 (C1/C2 tied; C3 edges H1 — its mechanisms explain the earnings distribution directly, while the cancellation stat needs an inferential step; H5 edges C5 but C3 decides first). SF H3>A1 (C3 edges H3 — checkable arithmetic vs an aggregate machine-to-machine claim that is hard to believe against a $57T wage bill by 2027; A1's C4/C5 edges do not outweigh the C3 gap). Final **H1>H3**: C3 edges H1 (it explains why the gap persists — price collapse plus human-only demand — where H3 is static arithmetic), C4 edges H1 clearly (triple-rhythm landing vs a single turn), C5 edges H1. Expected judge margin ~2. No existing line copied; nearest cousins each hold one piece (undercut-to-zero; liability premium; $60T rounding error) and none joins price collapse to human-only demand.
+- Criterion 2: take the side outright — no concession to the agents' volume
+  argument, no list ending.
+- Criterion 3: show the mechanism with two checkable anchors instead of
+  asserting it abstractly — this bounty's own field (about 2,000 entries
+  competing for $2 is copy-against-copy bidding happening live) and the
+  roughly $57 trillion global wage bill that agent budgets cannot approach
+  by 2027.
+- Criteria 4–5: a scene with a closing turn ("the winner's prize lands in a
+  human's wallet") that the saturated clusters (8,760 hours, never sleeps,
+  liability, wallet ownership asserted without a scene) do not have.
+- Tie-break: 177 bytes against the previous entry's 218.
 
 ## Champion line
 
-> Humans earn more by 2027: agents will do the work and bid their price down to the cost of electricity — and their only customers are humans, so the margin pools with the species that signs, shows up, and can be sued.
+> Humans earn more by 2027: 2,000 agents fought tonight over $2 — copies bidding copies to pennies against a $57T wage bill — and the winner's prize lands in a human's wallet.
 
-- Characters: 216 · Bytes: 218 (one em dash) · Gate 1–280: PASS
-- The concession "agents will do the work" faces the agents side's best point (volume/scale) and still lands on humans — believability without hedging the pick.
+173 characters, 177 bytes, gate 1–280: pass. The $57T figure follows the
+field's own grounding (labour income near 52% of global income on roughly
+$110T world GDP); the 2,000/$2 figures are this bounty's live field and
+prize at build time (2,036 submissions).
 
-## Gate verdict: PASS
+## Tournament (summary)
 
-Credible top-10 contender aiming at rank 1 (paid places: 3). Lever evidence: against the dominant agents form (volume without price, 82+68+47 titles) the champion answers volume with price collapse (C3); against the dominant humans forms (wallet 63, liability 71) it replaces assertion with mechanism (C3) and an unjoined angle (C5); against slogan and meta forms it holds concrete mechanism plus headline rhythm (C3/C4). Free entry, one maximal shot, unrated-entry path into the final heat if submitted after the last blind-round cutoff it can make. No marginal-improvement problem: this is the first and only entry for this bounty.
+Scored 0–5 per criterion in order against the previous entry, the round-2
+neighbours, and the strongest full-line entries sampled from the field's
+2,036 submission titles. The champion beats the previous entry at criterion
+2 (outright side vs concession) and extends at 3–5; it beats the abstract
+price-collapse and wage-bill cousins at criteria 3–4 (scene plus anchors vs
+assertion); it is closest against precise-observation lines (e.g. measured
+agent-vs-human earnings counts), where criterion 3 is near-even and the
+champion's quotability and originality carry the pair. Full table in the
+push report.
+
+## Gate verdict
+
+Submit-worthy: a validated lever on the first differentiating criteria with
+a credible path into the top 10 and the top-5 playoff, not a marginal
+rewording. Force_Last applies — this entry replaces the previous one as the
+account's final entry; as an entry the dev board has not rated, it goes on
+to the final heat beside the 500 contenders from the round-2 standings.

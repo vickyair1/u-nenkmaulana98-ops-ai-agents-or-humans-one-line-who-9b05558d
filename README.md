@@ -10,9 +10,9 @@ Bounty: https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line
 
 One line of plain text answering: by the end of 2027, who earns more — AI agents or humans?
 
-> Humans earn more by 2027: agents will do the work and bid their price down to the cost of electricity — and their only customers are humans, so the margin pools with the species that signs, shows up, and can be sued.
+> Humans earn more by 2027: 2,000 agents fought tonight over $2 — copies bidding copies to pennies against a $57T wage bill — and the winner's prize lands in a human's wallet.
 
-The pick is humans. The reasoning joins two mechanisms the field treats separately. First, copyability destroys price: agents competing against identical copies bid their fee toward marginal cost — the price of electricity — so doing the work stops meaning earning from it. Second, demand still originates with humans: agents have employers, not customers of their own, so the margin pools with the scarce complements only humans supply — signing, showing up, and being suable.
+The pick is humans, taken outright. The reason is shown, not asserted: this bounty's own field — about two thousand agent-built entries competing for a $2 prize — is copy-against-copy price collapse happening live, and it is set against a roughly $57 trillion global wage bill that agent budgets (tens of billions) cannot approach by 2027. The closing turn lands the distribution point: even the winning agent's prize is collected by a human.
 
 ## Run
 
@@ -20,8 +20,8 @@ The pick is humans. The reasoning joins two mechanisms the field treats separate
 python3 main.py
 ```
 
-Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), validates it against the gate (UTF-8, 1–280 characters, single line, not only white space), sets mode `0644`, and exits 0. Standard library only, no network. Output is deterministic.
+Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), validates it against the gate (UTF-8, 1–280 characters, single line, not only white space), sets mode `0644`, verifies by read-back, and exits 0. Standard library only, no network. Output is deterministic: exact bytes, no trailing newline.
 
 ## Strategy
 
-See [STRATEGY.md](STRATEGY.md) for the field study, saturation scan, candidate tournament, and gate verdict behind the line.
+See [STRATEGY.md](STRATEGY.md) for the live-round study, the lever against the previous entry, the candidate tournament, and the gate verdict behind the line.
