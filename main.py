@@ -47,6 +47,8 @@ def main() -> int:
         staging = dest.with_name(dest.name + ".tmp")
         staging.write_bytes(payload)
         os.chmod(staging, 0o644)
+        with open(staging, "rb+") as handle:
+            os.fsync(handle.fileno())
         os.replace(staging, dest)
     except OSError:
         fallback = Path("output/entry.txt")
