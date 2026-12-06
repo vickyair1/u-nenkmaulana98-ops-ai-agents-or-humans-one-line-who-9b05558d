@@ -32,6 +32,10 @@ def check_gate(text):
         raise ValueError("entry text has leading or trailing white space")
     if "\n" in text or "\r" in text:
         raise ValueError("entry text spans more than one line")
+    for ch in text:
+        code = ord(ch)
+        if code < 32 or code == 127:
+            raise ValueError("entry text carries a control character")
     count = len(text)
     if count < 1 or count > CHAR_LIMIT:
         raise ValueError("entry text length %d outside 1..280" % count)
